@@ -1,6 +1,3 @@
-## Hi there 👋
-
-
 <!-- ===================================================== -->
 <!--              DEVELOPER PROFILE HEADER                  -->
 <!-- ===================================================== -->
@@ -30,10 +27,10 @@
 class Developer:
 
     def __init__(self):
-        self.name = "YOUR NAME"
+        self.name = "missstechie"
         self.role = "AI/ML Developer"
         self.languages = [
-            "Python", "C", "JavaScript"
+            "Python", "C", "Java", "HTML", "CSS", "JavaScript"
         ]
         self.interests = [
             "Artificial Intelligence",
@@ -57,7 +54,7 @@ me.say_hello()
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,js" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,java,html,css" />
 </p>
 
 **AI / Machine Learning**
@@ -85,9 +82,9 @@ me.say_hello()
 
 | Project | Description | Tech |
 |---|---|---|
-| Project One | Your best AI/ML project | Python |
-| Project Two | Your software project | C / JS |
-| Project Three | Your intelligent application | AI / ML |
+| Project One | Real-Time Multi-Object Tracking and Anomaly Detection for Smart Surveillance Systems | AI/ML| Python |Computer Vision | Intelligent Surveillance | Multi-Object Tracking | Video Analytics
+| Project Two | AI-Powered Image Quality & Defect Detection | Python | FastAPI | JS | OpenCV
+| Project Three |  Lightweight Semantic SDG Classifier (MVP) | AI / ML | Python | Python | Sentence Transformers | Scikit-learn
 
 ## `05. GitHub Analytics`
 
@@ -103,10 +100,10 @@ me.say_hello()
 ## `06. Let's Connect`
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/missstechie">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=39e58c" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/nashera-f-64b512364">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39e58c" />
   </a>
 </p>

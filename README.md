@@ -1,17 +1,15 @@
 
-<!-- ====================================================== -->
-<!--                Hi, I'm missstechie👋           -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07140D,45:123D27,100:39E58C&height=210&section=header&text=MISSSTECHIE&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%2F%20ML%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07140D,50:123D27,100:39E58C&height=160&section=header" width="100%" />
 
-<h2>Building Intelligence. Engineering Possibilities.</h2>
+<h1>Hi, I'm missstechie 👋</h1>
+
+<h3>AI/ML Developer | Software Engineer</h3>
 
 <p>
-  Exploring the intersection of Artificial Intelligence,
-  Machine Learning, Computer Vision and Software Engineering.
+  Building intelligent solutions, exploring emerging technologies,
+  and turning ideas into reality.
 </p>
 
 <p>
@@ -20,10 +18,8 @@
   </a>
   <a href="https://www.linkedin.com/in/nashera-f-64b512364/">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39E58C" />
-  </a>
+    </a>
 </p>
-
-</div>
 
 ---
 
@@ -270,24 +266,18 @@ STATUS: ALWAYS LEARNING_
 
 ---
 
-## `07 // LET'S CONNECT`
+### Thanks for stopping by, Let's Connect! 💚
 
-<div align="center">
-
-<a href="https://github.com/missstechie">
-  <img src="https://img.shields.io/badge/GitHub-EXPLORE%20MY%20WORK-0D1117?style=for-the-badge&logo=github&logoColor=39E58C" />
-</a>
-
-<a href="https://www.linkedin.com/in/nashera-f-64b512364/">
-  <img src="https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-0D1117?style=for-the-badge&logo=linkedin&logoColor=39E58C" />
-</a>
-
-<br/><br/>
-
-### `THINK. BUILD. INNOVATE.`
+**Think. Build. Innovate.**
 
 *Curiosity drives innovation. Code makes it real.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39E58C,50:123D27,100:07140D&height=130&section=footer" width="100%" />
+<a href="https://github.com/missstechie">
+  GitHub
+</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/nashera-f-64b512364/">
+  LinkedIn
+</a>
 
 </div>

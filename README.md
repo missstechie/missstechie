@@ -1,120 +1,130 @@
-<!-- ===================================================== -->
-<!--              DEVELOPER PROFILE HEADER                  -->
-<!-- ===================================================== -->
 
-<h1 align="center">Hi, I'm missstechie 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  AI / ML Practitioner | Tech Explorer
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07140D,50:123D27,100:39E58C&height=190&section=header&text=MISSSTECHIE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20SOFTWARE%20ENGINEERING&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
-<p align="center">
-  Building intelligent systems, exploring AI, and creating software
-  that solves real-world problems.
+<h3>Building Intelligence. Engineering Possibilities.</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-39E58C?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Python-39E58C?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-39E58C?style=flat-square&labelColor=0D1117" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-39e58c?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Domain-Machine%20Learning-39e58c?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Mindset-Always%20Learning-39e58c?style=for-the-badge&labelColor=0d1117" />
-</p>
+</div>
 
 ---
 
-## `01. About Me`
+## `01 // WHO AM I?`
 
 ```python
-class Developer:
+class MissStechie:
 
     def __init__(self):
-        self.name = "missstechie"
+        self.username = "missstechie"
         self.role = "AI/ML Developer"
-        self.languages = [
-            "Python", "C", "Java", "HTML", "CSS", "JavaScript"
-        ]
+        self.languages = ["Python", "C", "JavaScript"]
+
         self.interests = [
             "Artificial Intelligence",
             "Machine Learning",
             "Deep Learning",
+            "Generative AI",
             "Natural Language Processing",
             "Computer Vision",
+            "Neural Networks",
+            "Data Science",
             "Software Engineering"
         ]
 
-    def say_hello(self):
-        print("Welcome to my GitHub!")
-        print("Let's build something intelligent.")
+        self.mindset = "Learn. Build. Experiment. Repeat."
 
-me = Developer()
-me.say_hello()
+    def current_mission(self):
+        return "Turning ideas into intelligent solutions."
+
+developer = MissStechie()
+print(developer.current_mission())
 ```
 
-## `02. Tech Arsenal`
+## `02 // TECH ARSENAL`
 
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,java,html,css" />
-</p>
-
-**AI / Machine Learning**
-
-`Machine Learning` · `Deep Learning` · `Neural Networks` · `NLP` · `Computer Vision` · `Generative AI`
-
-**Tools & Technologies**
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,tensorflow,pytorch,sklearn,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,c,js" />
 </p>
 
-## `03. What I'm Exploring`
-- Robotics and Autonomous systems
-- Artificial Intelligence and intelligent applications
-- Machine Learning model development
-- Deep Learning and neural networks
-- Generative AI and LLM applications
-- Data science and predictive analytics
-- Scalable software development
+### AI / Machine Learning
 
-## `04. Featured Projects`
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+</p>
 
-<!-- Replace these with your actual repositories -->
+### Development Tools
 
-| Project | Description | Tech |
-|---|---|---|
-| Project One | Real-Time Multi-Object Tracking and Anomaly Detection for Smart Surveillance Systems | AI/ML| Python |Computer Vision | Intelligent Surveillance | Multi-Object Tracking | Video Analytics
-| Project Two | AI-Powered Image Quality & Defect Detection | Python | FastAPI | JS | OpenCV
-| Project Three |  Lightweight Semantic SDG Classifier (MVP) | AI / ML | Python | Python | Sentence Transformers | Scikit-learn
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,anaconda,docker" />
+</p>
 
-## `05. GitHub Analytics`
+### Areas of Exploration
+
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Neural Networks
+- Generative AI & Large Language Models
+- Natural Language Processing
+- Computer Vision
+- Data Science & Predictive Analytics
+- Intelligent Automation
+
+## `03 // CURRENTLY EXPLORING`
+
+```bash
+> Exploring intelligent systems
+> Experimenting with ML models
+> Learning advanced AI concepts
+> Building practical applications
+> Improving software engineering skills
+```
+
+## `04 // FEATURED PROJECTS`
+
+<div align="center">
+
+| Project | Description | Technology |
+|:--|:--|:--|
+| Coming Soon | AI / ML Project | Python |
+| Coming Soon | Intelligent Application | AI |
+| Coming Soon | Software Engineering Project | C / JavaScript |
+
+</div>
+
+*More experiments and creations coming soon.*
+
+## `05 // BEYOND THE CODE`
+
+- 🧠 Curious about how intelligence works.
+- ⚡ Passionate about solving complex problems.
+- 🔬 Love experimenting with emerging technologies.
+- 🚀 Believe in continuous learning and building.
+
+## `06 // CONNECT WITH ME`
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&title_color=39e58c&icon_color=39e58c" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true&title_color=39e58c" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&ring=39e58c&fire=39e58c&currStreakLabel=39e58c" />
-</p>
-
-## `06. Let's Connect`
-
-<p>
   <a href="https://github.com/missstechie">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=39e58c" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39E58C" />
   </a>
-  <a href="https://www.linkedin.com/in/nashera-f-64b512364">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39e58c" />
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39E58C" />
   </a>
 </p>
 
----
+<div align="center">
 
-<p align="center">
-  <i>"Turning curiosity into code, and ideas into intelligence."</i>
-</p>
+### `INITIALIZING THE FUTURE...`
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39e58c&height=100&section=footer" />
-</p>
+**Think. Code. Create. Repeat.**
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39E58C,50:123D27,100:07140D&height=100&section=footer" width="100%" />
+
+</div>
